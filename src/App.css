@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  padding: 18px;
+  border: 2px solid #222;
+  border-radius: 12px;
+}
+
+.title {
+  margin: 0 0 10px 0;
+  font-size: 28px;
+  text-align: center;
+}
+
+.status {
+  margin: 8px 0;
+  text-align: center;
+  font-size: 16px;
+}
+
+.turn {
+  margin: 8px 0 14px 0;
+  text-align: center;
+}
+
+.player {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 14px 0 16px 0;
+}
+
+.cell {
+  height: 95px;
+  font-size: 44px;
+  font-weight: bold;
+  border: 2px solid #222;
+  cursor: pointer;
+  background: white;
+}
+
+.cell:disabled {
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+.reset {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid #222;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hint {
+  margin-top: 12px;
+  font-size: 13px;
+  text-align: center;
+  opacity: 0.8;
+}
+
+.x {
+  color: red;
+}
+
+.o {
+  color: blue;
+}
+
+
+@media (max-width: 420px) {
+  .cell {
+    height: 78px;
+    font-size: 38px;
+  }
+  .title {
+    font-size: 24px;
+  }
+}
